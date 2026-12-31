@@ -1,39 +1,65 @@
-FISKANA FOUNDER & ENTREPRENEUR 
+FISKANA FOUNDER · ENTREPRENEUR · BUSINESS DEVELOPER 
 
-Building Businesses. Creating Value. Shaping Opportunities.
+Building Businesses. Creating Value. Shaping the Future.
 
-Welcome to my professional portfolio.
+ABOUT 
 
-I am an independent entrepreneur focused on business development, strategic thinking, digital innovation, and exploring opportunities with long-term potential.
+An entrepreneurial profile focused on business development, strategic thinking, innovation, and emerging market opportunities.
 
-My vision is to transform ideas into meaningful projects and sustainable business opportunities.
+Exploring ideas, developing business concepts, and building practical frameworks designed to create sustainable value.
 
-AREAS OF FOCUS 
+Based in Indonesia | Global Perspective
 
-01. Entrepreneurship & Business Ventures
+BUSINESS PORTFOLIO 01 — BUSINESS VENTURES 
 
 Exploring business opportunities, venture concepts, and sustainable business models.
 
-02. Strategic Insights
+Explore Business Ventures →
 
-Market research, competitive analysis, and strategic business development.
+02 — STRATEGIC INSIGHTS 
 
-03. Innovation & Technology
+Market intelligence, competitive analysis, research, and strategic decision-making.
 
-Artificial intelligence, automation, digital solutions, and emerging technologies.
+Explore Strategic Insights →
 
-04. Consumer Brand Development
+03 — INNOVATION LAB 
 
-Product concepts, brand positioning, consumer markets, and marketing strategies.
+Exploring artificial intelligence, automation, emerging technologies, and digital innovation.
 
-05. Venture Development
+Explore Innovation Lab →
 
-Business frameworks, operational planning, and execution strategies.
+04 — CONSUMER BRAND STUDIO 
 
-FEATURED PROJECTS Project Focus Business Ventures Business Development Strategic Insights Market Intelligence Innovation Lab AI & Technology Consumer Brand Studio Brand Development Venture Playbook Business Strategy MY PRINCIPLES Think strategically. Build with purpose. Focus on creating value. Embrace innovation. Execute with discipline. GLOBAL OUTLOOK 
+Consumer product concepts, brand positioning, identity development, and marketing strategies.
 
-Based in Indonesia.
+Explore Consumer Brand Studio →
 
-Open to meaningful global opportunities, business collaborations, and innovative ideas.
+05 — VENTURE PLAYBOOK 
+
+Business frameworks, operational planning, venture development, and execution strategies.
+
+Explore Venture Playbook →
+
+STRATEGIC INTERESTS Entrepreneurship & Business Development Artificial Intelligence & Digital Innovation Market Research & Business Intelligence Consumer Brands & Product Development Venture Strategy & Growth Opportunities CORE PRINCIPLES 
+
+VISION — Think beyond conventional boundaries.
+
+STRATEGY — Turn opportunities into actionable plans.
+
+INNOVATION — Embrace technology and new possibilities.
+
+EXECUTION — Build with discipline and purpose.
+
+VALUE — Focus on sustainable, long-term impact.
+
+GLOBAL OUTLOOK 
+
+Interested in exploring international business opportunities, meaningful collaborations, emerging technologies, and innovative ventures.
+
+Open to connecting with entrepreneurs, innovators, and forward-thinking professionals worldwide.
 
 THINK BEYOND. BUILD WITH PURPOSE. CREATE LASTING VALUE. 
+
+FISKANA — Entrepreneurial Vision. Strategic Execution.
+
+
