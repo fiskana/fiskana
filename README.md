@@ -1,3 +1,4 @@
+<img width="2056" height="765" alt="file_00000000fca49211a7a7b13eeb2a6eda" src="https://github.com/user-attachments/assets/c2eab14a-1763-4798-81a5-9d8aed384dce" />
 FISKANA FOUNDER · ENTREPRENEUR · BUSINESS DEVELOPER 
 
 Building Businesses. Creating Value. Shaping the Future.
